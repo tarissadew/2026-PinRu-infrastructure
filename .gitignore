@@ -1,0 +1,8 @@
+# Secrets
+*.pem
+*.key
+*.p12
+
+# Terraform/Docker
+.terraform/
+*.tfstate
